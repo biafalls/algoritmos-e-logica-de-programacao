@@ -1,10 +1,18 @@
-# Algoritmos e Lógica de Programação em C
+# Exercícios em C
 
 ## Sobre
 
-Este repositório reúne exercícios desenvolvidos em linguagem C durante a disciplina de Algoritmos e Lógica de Programação, cursada no primeiro semestre da graduação.
+Este repositório reúne exercícios desenvolvidos em linguagem C durante os dois primeiros semestres da graduação.
 
-Embora os exercícios tenham sido realizados nesse período, eles foram organizados e publicados posteriormente com o objetivo de documentar meu aprendizado, registrar minha evolução e manter um histórico dos conceitos fundamentais de programação estudados ao longo da disciplina.
+Os exercícios foram realizados nas disciplinas de **Algoritmos e Lógica de Programação** e **Linguagem de Programação I**, sendo organizados e publicados posteriormente com o objetivo de documentar meu aprendizado, registrar minha evolução e manter um histórico dos conceitos estudados ao longo da graduação.
+
+## Estrutura
+
+- 📁 **Algoritmos e Lógica de Programação**
+  - Exercícios desenvolvidos durante o primeiro semestre.
+
+- 📁 **Linguagem de Programação I**
+  - Exercícios desenvolvidos durante o segundo semestre.
 
 ## Conteúdos abordados
 
@@ -15,7 +23,10 @@ Embora os exercícios tenham sido realizados nesse período, eles foram organiza
 - Estruturas de repetição
 - Vetores e matrizes
 - Funções
-- Resolução de problemas utilizando a linguagem C
+- Ponteiros *(caso tenha estudado)*
+- Structs *(caso tenha estudado)*
+- Arquivos *(caso tenha estudado)*
+- Alocação dinâmica *(caso tenha estudado)*
 
 ## Linguagem utilizada
 
